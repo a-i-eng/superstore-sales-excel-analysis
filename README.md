@@ -163,4 +163,4 @@ Superstore Sales dataset, a public dataset available on Kaggle.
 - `Dashboard.pdf`: a static view of the dashboard
 
 ## Author
-[Your Name] · [linkedin.com/in/alkaiasmin] · [alkaiasmin2000@gmail.com]
+[Your Name] · [linkedin.com/in/alkaiasmin2000] · [alkaiasmin2000@gmail.com]
